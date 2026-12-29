@@ -2,9 +2,9 @@
 
 Anotações, exercícios, desafios e projetos do bootcamp **Potência Tech iFood - Programação do Zero** da [DIO](https://web.dio.me/track/potencia-tech-ifood-programacao-do-zero).
 
-## Estrutura do Bootcamp (40/41 concluídas — pesquisa de satisfação à parte)
+## Estrutura do Bootcamp (41/41 concluídas — pesquisa de satisfação à parte)
 
-1. **Princípios de Desenvolvimento Ágil e Colaborativo** (5/6 — pendente: *Trabalhando em Equipes Ágeis*)
+1. **Princípios de Desenvolvimento Ágil e Colaborativo** (6/6)
 2. **Introdução a Lógica de Programação** (6/6)
 3. **Explorando Operadores** (6/6)
 4. **Dominando Estruturas de Controle** (6/6)
